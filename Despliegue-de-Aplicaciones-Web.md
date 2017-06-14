@@ -16,10 +16,9 @@ password: profesor
 
 En cuanto al servidor Debian, éste cuenta con los servicios de Bind, Apache,
 MySql, ProFTP y PhpMyAdmin. Allí se ha montado una zona (.mets), y dos servidores 
-apache (documentaciongoteam.mets y goteam.mets). Mediante el dominio
-documentaciongoteam.mets se accede a un index de directorios donde está la
-copia de seguridad de la aplicación, de la base de datos y un archivo que
-explica los pasos a seguir para la instalación de la misma. El dominio goteam.mets
+apache (documentaciongesticole.mets y gesticole.mets). Mediante el dominio
+documentaciongesticole.mets se accede a un index de directorios donde está la
+copia de seguridad de la aplicación y de la base de datos. El dominio gesticole.mets
 recoge la aplicación final.
  
 
